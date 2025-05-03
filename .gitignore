@@ -7,8 +7,6 @@ instance/
 flask_session/
 
 # Virtual environment folder
-myenv/
+venv/
 
-# IDE-specific files
-.vscode/
-.idea/
+
